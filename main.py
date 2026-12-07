@@ -2,7 +2,8 @@ def main() -> None:
  """Run the application."""
  print("UST Trainee Project started. Welcome!")
  greet()
- farewell
+ farewell()
+ batch = get_batch_info()
 if __name__ == '__main__':
  main()
 
