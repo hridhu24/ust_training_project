@@ -1,5 +1,5 @@
 def main() -> None:
- """Run the application."""
+ """UST Trainee Project --  Sprint 1 build"""
  print("UST Trainee Project started. Welcome!")
  greet()
  farewell()
@@ -20,3 +20,6 @@ def  get_batch_info():
   "start_date" : "10-12-2026"
  }
  return batch
+
+def summary():
+ print("summary")
