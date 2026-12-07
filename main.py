@@ -1,5 +1,5 @@
 def main() -> None:
- """UST Trainee Project -- production-ready CLI."""
+ """UST Trainee Project"""
  print("UST Trainee Project started. Welcome!")
  greet()
  farewell()
