@@ -20,3 +20,6 @@ def  get_batch_info():
   "start_date" : "10-12-2026"
  }
  return batch
+
+def summary():
+ print("summary")
